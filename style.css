@@ -1,0 +1,140 @@
+*{
+    /* box-sizing: border-box; */
+    margin: 0px;
+    padding: 0px;
+}
+html{
+    font-size: 10px;
+}
+.container{
+    grid-template-areas: 'header'
+                          'main'
+                        'footer';
+    justify-content: center;
+    /* font-size: 10px; */
+}
+header{
+    /* border: 10px solid red; */
+    width: 800px;
+    height: 60px;
+    grid-area: header;
+    display: grid;
+    background-color: yellow;
+    grid-template-columns: 1fr 3fr 1fr;
+    grid-template-rows: 1fr;
+    justify-content: center;
+    place-items: center;
+    position: fixed;
+    top: 10px;
+    place-self: center;
+    border-radius: 10px;
+}
+.logo{
+    background-color: black;
+    color: yellow;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-size: 2rem;
+
+}
+.applybtn button{
+    background-color: black;
+    color: yellow;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 10px;
+    font-size: 1.5rem;
+}
+header div{
+    /* border: 5px solid rgb(0, 0, 0); */
+}
+ul{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr;
+}
+
+ul li{
+   list-style-type: none;
+   
+}
+li a{
+    text-decoration: none;
+    color: black;
+    font-size: 1.5rem;
+    
+}
+main{
+    grid-area: main;
+    margin-top: 100px;
+}
+.box1{
+    border: 10px solid red;
+    width: 600px;
+    height: 400px;
+    /* margin: 0px auto;  */
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    place-self: center;
+    /* justify-items: center; */
+    align-content: space-around;
+    
+    
+}
+.box1 h1{
+    font-size: 8rem;
+    font-weight: bolder;
+}
+.box1 p{
+    font-size: 1.5rem;
+}
+.animationbox{
+    background-color: blue;
+    width: 1000px;
+    height: 300px;
+    place-self: center;
+    margin-top: 100px;
+}
+.animationbox h1{
+    font-size: 5rem;
+    color: yellow;
+    font-weight: bolder;
+    background-color: black;
+    width: 400px;
+    padding: 20px;
+    
+}
+.box2{
+    width: 700px;
+    height: 300px;
+    /* font-size: 6rem; */
+    /* border: 10px solid blueviolet; */
+    place-self: center;
+    margin-top: 50px;
+    align-content: space-around;
+}
+.box2 h1{
+    font-size: 6rem;
+    /* font-weight: 900; */
+}
+.box2 p{
+    font-size: 2rem;
+    margin-top: 10px;
+}
+.multipleboxes{
+    display: grid;
+    width: 800px;
+    height: 800px;
+   
+
+}
+.multipleboxes div{
+    border: 10px solid red;
+}
+
+footer{
+    grid-area: footer;
+}
